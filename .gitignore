@@ -17,3 +17,6 @@
 
 # Output (uncomment to track PDFs)
 # *.pdf
+
+# macOS
+.DS_Store

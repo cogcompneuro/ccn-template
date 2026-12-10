@@ -1,0 +1,3 @@
+# Extended abstract templates are not currently published.
+# They are kept locally in .unpublished/ and are not tracked by git.
+.unpublished/

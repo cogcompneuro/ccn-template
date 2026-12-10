@@ -6,6 +6,7 @@
 
 - Template updates for CCN 2027, revised AI disclosure policy, and formatting fixes.
 - AI use disclosure statement is now required, per the [CCN 2027 Generative AI Policy](https://cogcompneuro.github.io/docs/2027/Generative%20AI%20policy/); all templates link to the policy. Word templates synced with the revised example disclosures.
+- Reorganized into `proceedings/` and `extended_abstracts/` folders. Extended abstract templates (LaTeX, Typst and Word) are not currently published: they are kept in a git-ignored `extended_abstracts/.unpublished/` folder.
 
 ## 2026
 
