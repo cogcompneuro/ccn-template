@@ -193,14 +193,14 @@ the submitted work."
 
 "We used GitHub Copilot to draft analysis code.
 The authors reviewed and tested the code and take full responsibility for
-the submitted work.""
+the submitted work."
 
 
 = Double-blind Review
 
 CCN's reviewing process is double-blind, and it is the authors' responsibility to
 anonymize their submissions. Do not include any identifying information, such as
-author names, affiliations, or identifying acknowledgments, in the abstract, main text,
+author names, affiliations, or identifiable acknowledgments, in the abstract, main text,
 figures, or metadata. When citing your own prior work, refer to it in the third
 person (e.g., "Author et al. (2024) show ...") rather than in a way that reveals
 your authorship (e.g., "in our previous work"). We encourage including links to
