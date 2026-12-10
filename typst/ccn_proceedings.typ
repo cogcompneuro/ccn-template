@@ -175,13 +175,7 @@ Display equations should be set out from the text and numbered for easy referenc
 $ P(H | D) = (P(D | H) P(H)) / P(D) . $
 
 
-= Supplementary Materials
-
-A technical "*Appendix*" may start on a new page after the references.
-
-An *Acknowledgments* section may appear before the references
-to include author contributions. Acknowledgments do not count toward the submission
-page limit. Any acknowledgments included for review must be anonymized.
+= AI Use Disclosure
 
 *All submissions are required to include an AI use disclosure statement*,
 specifying which tools were used and for what purposes. Submissions that did not
@@ -206,6 +200,13 @@ the submitted work."
 The authors reviewed and tested the code and take full responsibility for
 the submitted work."
 
+= Supplementary Materials
+
+A technical "*Appendix*" may start on a new page after the references.
+
+An *Acknowledgments* section may appear before the references
+to include author contributions. Acknowledgments do not count toward the submission
+page limit. Any acknowledgments included for review must be anonymized.
 
 = Double-blind Review
 
