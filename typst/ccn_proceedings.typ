@@ -183,10 +183,12 @@ An *Acknowledgments* section may appear before the references
 to include author contributions. Acknowledgments do not count toward the submission
 page limit. Any acknowledgments included for review must be anonymized.
 
-*All submissions are strongly encouraged to include an AI use disclosure statement*,
+*All submissions are required to include an AI use disclosure statement*,
 specifying which tools were used and for what purposes. Submissions that did not
-use generative AI should state this explicitly. The goal of this policy is to
-encourage transparency between authors and reviewers about AI use.
+use generative AI must state this explicitly. The goal of this policy is to
+encourage transparency between authors and reviewers about AI use. See the
+#link("https://cogcompneuro.github.io/docs/2027/Generative%20AI%20policy/")[CCN 2027 Generative AI Policy]
+for permitted uses of AI and further details.
 
 Place the statement in an "AI Use Disclosure" section before the references, and
 keep it anonymous for review.
