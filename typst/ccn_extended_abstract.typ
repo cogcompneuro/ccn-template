@@ -166,18 +166,20 @@ Display equations should be set out from the text and numbered for easy referenc
 $ P(H | D) = (P(D | H) P(H)) / P(D) . $
 
 
-= Supplementary Materials
-
-Technical appendices are not permitted for extended abstracts.
+= Acknowledgments
 
 An *Acknowledgments* section may appear before the references
 to include author contributions. Acknowledgments do not count toward the submission
 page limit. Any acknowledgments included for review must be anonymized.
 
-*All submissions are strongly encouraged to include an AI use disclosure statement*,
+= AI Use Disclosure
+
+*All submissions are required to include an AI use disclosure statement*,
 specifying which tools were used and for what purposes. Submissions that did not
-use generative AI should state this explicitly. The goal of this policy is to
-encourage transparency between authors and reviewers about AI use.
+use generative AI must state this explicitly. The goal of this policy is to
+encourage transparency between authors and reviewers about AI use. See the
+#link("https://cogcompneuro.github.io/docs/2027/Generative%20AI%20policy/")[CCN 2027 Generative AI Policy]
+for permitted uses of AI and further details.
 
 Place the statement in an "AI Use Disclosure" section before the references, and
 keep it anonymous for review.
@@ -193,14 +195,17 @@ the submitted work."
 
 "We used GitHub Copilot to draft analysis code.
 The authors reviewed and tested the code and take full responsibility for
-the submitted work.""
+the submitted work."
 
+= Supplementary Materials
+
+Technical appendices are not permitted for extended abstracts.
 
 = Double-blind Review
 
 CCN's reviewing process is double-blind, and it is the authors' responsibility to
 anonymize their submissions. Do not include any identifying information, such as
-author names, affiliations, or identifying acknowledgments, in the abstract, main text,
+author names, affiliations, or identifiable acknowledgments, in the abstract, main text,
 figures, or metadata. When citing your own prior work, refer to it in the third
 person (e.g., "Author et al. (2024) show ...") rather than in a way that reveals
 your authorship (e.g., "in our previous work"). We encourage including links to
